@@ -1,0 +1,10 @@
+name: Twilio Developer Kit
+repo: https://github.com/twilio/ai
+tagline: Skills + MCP for Twilio APIs
+description: Ship Twilio integrations faster. Includes 40+ skills covering SMS, Voice, WhatsApp, Verify, and SendGrid—plus an MCP server for searching Twilio docs. Skills guide you through auth setup, compliance (A2P 10DLC, toll-free registration), and common pitfalls before you write code.
+tags:
+  - twilio
+  - sms
+  - voice
+  - messaging
+  - mcp
