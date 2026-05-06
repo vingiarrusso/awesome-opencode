@@ -1,0 +1,4 @@
+name: Twilio Opencode Agents Plugins
+repo: https://github.com/twilio/ai
+tagline: Official Twilio Skills for AI coding agents building on Twilio.
+description: Official Twilio Skills for AI coding agents. Covers SMS, MMS, WhatsApp, RCS, Voice, Verify, SendGrid, Conversations, Messaging Services, Compliance (A2P 10DLC, Toll-Free, STIR/SHAKEN), and more.
